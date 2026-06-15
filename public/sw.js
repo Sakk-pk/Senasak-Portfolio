@@ -2,9 +2,7 @@
 const CACHE_NAME = "portfolio-cache-v1";
 const ASSETS_TO_CACHE = [
   "/",
-  "/index.html",
-  "/styles.css",
-  "/app.js",
+  "/manifest.json",
   "/icon-192.png",
   "/icon-512.png"
 ];
