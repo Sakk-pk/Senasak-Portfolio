@@ -1,0 +1,24 @@
+{
+  "name": "Senasak — Developer Portfolio",
+  "short_name": "Senasak",
+  "description": "Premium developer portfolio of Senasak — building scalable web apps with React, Laravel, PHP and MySQL.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121216",
+  "theme_color": "#ff2d55",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
