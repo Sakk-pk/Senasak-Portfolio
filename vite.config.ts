@@ -13,11 +13,17 @@ const isLovableSandbox =
   !!process.env.DEV_SERVER__PROJECT_PATH;
 
 export default defineConfig({
-  tanstackStart: {
-    // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-    // nitro/vite builds from this
-    server: { entry: "server" },
-  },
-  plugins: isLovableSandbox ? [] : [tanstackStart(), react()],
+  cloudflare: false,
+  plugins: isLovableSandbox
+    ? []
+    : [
+        tanstackStart({
+          server: { entry: "server" },
+          prerender: {
+            enabled: true,
+          },
+        }),
+        react(),
+      ],
 });
 
